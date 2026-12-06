@@ -1,0 +1,11 @@
+# rahasia (server key Midtrans)
+.env
+.env.local
+.env.*.local
+# Vercel CLI
+.vercel
+
+.vercel
+
+# video promosi hasil render (besar)
+promo/*.mp4

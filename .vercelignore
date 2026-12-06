@@ -1,0 +1,6 @@
+# Tidak perlu ikut ke Vercel (server key diisi lewat Environment Variables di dashboard)
+.env
+.env.*
+server-lokal.js
+.claude
+promo

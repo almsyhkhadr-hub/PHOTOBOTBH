@@ -1,0 +1,6 @@
+{
+  "outputDirectory": "public",
+  "functions": {
+    "api/studio.js": { "includeFiles": "private/studio/**" }
+  }
+}
